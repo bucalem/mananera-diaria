@@ -1,21 +1,69 @@
 {
-  "fecha": "2026-12-01",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 01 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-01-de-diciembre-de-2026?idiom=es",
-  "incompleto": false,
-  "n_preguntas": 28,
+  "fecha": "2026-12-02",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 02 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-02-de-diciembre-de-2026?idiom=es",
+  "incompleto": true,
+  "n_preguntas": 2,
   "temas": [
-    "Visión patria",
-    "Así aplicó",
-    "Aplicó así",
-    "Obesidad infantil",
-    "Plurinominales",
-    "Libertad independencia"
+    "Lluvias severas",
+    "Sonido",
+    "Alertamiento",
+    "Programa vivienda",
+    "Tsunamis",
+    "Servicio meteorológico"
   ],
   "participantes": [
     {
-      "nombre": "BENEFICIARIA INFONAVIT",
-      "cargo": "BENEFICIARIA INFONAVIT",
+      "nombre": "RAYMUNDO RIVAS RENTERÍA",
+      "cargo": "BENEFICIARIO INFONAVIT DEL PROGRAMA VIVIENDA PARA EL BIENESTAR",
+      "categoria": "otros",
+      "intervenciones": 144
+    },
+    {
+      "nombre": "JOSÉ ANTONIO PEÑA MERINO",
+      "cargo": "TITULAR DE LA AGENCIA DE TRANSFORMACIÓN DIGITAL Y TELECOMUNICACIONES",
+      "categoria": "otros",
+      "intervenciones": 49
+    },
+    {
+      "nombre": "OFELIA NOEHMÍ MUÑOZ",
+      "cargo": "ESPOSA DE BENEFICIARIO INFONAVIT DEL PROGRAMA VIVIENDA PARA EL BIENESTAR",
+      "categoria": "otros",
+      "intervenciones": 36
+    },
+    {
+      "nombre": "OCTAVIO ROMERO OROPEZA",
+      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES (INFONAVIT)",
+      "categoria": "directores",
+      "intervenciones": 16
+    },
+    {
+      "nombre": "EVELYN MELANI RIVAS MUÑOZ",
+      "cargo": "HIJA DE BENEFICIARIO INFONAVIT DEL PROGRAMA VIVIENDA PARA EL BIENESTAR",
+      "categoria": "otros",
+      "intervenciones": 5
+    },
+    {
+      "nombre": "FABIÁN VÁZQUEZ ROMAÑA",
+      "cargo": "COORDINADOR GENERAL DEL SERVICIO METEOROLÓGICO NACIONAL (SMN)",
+      "categoria": "otros",
+      "intervenciones": 4
+    },
+    {
+      "nombre": "SAMUEL GARCÍA SEPÚLVEDA",
+      "cargo": "GOBERNADOR DE NUEVO LEÓN",
+      "categoria": "gobernadores",
+      "intervenciones": 4
+    },
+    {
+      "nombre": "JOSÉ IRACHETA CARROLL",
+      "cargo": "SUBSECRETARIO DE ORDENAMIENTO TERRITORIAL, URBANO Y VIVIENDA",
+      "categoria": "secretarios",
+      "intervenciones": 1
+    },
+    {
+      "nombre": "LAURA VELÁZQUEZ ALZÚA",
+      "cargo": "COORDINADORA NACIONAL DE PROTECCIÓN CIVIL",
       "categoria": "otros",
       "intervenciones": 1
     }
