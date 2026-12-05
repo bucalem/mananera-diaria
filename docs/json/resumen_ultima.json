@@ -1,77 +1,29 @@
 {
-  "fecha": "2026-12-03",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 03 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-03-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-04",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 04 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-04-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 78,
+  "n_preguntas": 45,
   "temas": [
-    "Nestlé",
-    "Teletón",
-    "Crit",
-    "Café",
-    "Productores",
-    "Cafeticultores"
+    "Calakmul",
+    "Movimiento conciencia",
+    "Alfombras florales",
+    "Mono saraguato",
+    "Patrimonio mundial",
+    "Materiales naturales"
   ],
   "participantes": [
     {
-      "nombre": "COLUMBA JAZMÍN LÓPEZ GUTIÉRREZ",
-      "cargo": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
-      "categoria": "secretarios",
-      "intervenciones": 36
-    },
-    {
-      "nombre": "XIMENA ESCOBEDO JUÁREZ",
-      "cargo": "SUBSECRETARIA DE INDUSTRIA Y COMERCIO DE LA SECRETARÍA DE ECONOMÍA",
-      "categoria": "secretarios",
-      "intervenciones": 9
-    },
-    {
-      "nombre": "MARÍA DE LOS ÁNGELES CRUZ HERNÁNDEZ",
-      "cargo": "REPRESENTANTE DE LA SECRETARÍA DE AGRICULTURA Y DESARROLLO RURAL EN CHIAPAS",
-      "categoria": "otros",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "NOEMÍ JUÁREZ PÉREZ",
-      "cargo": "SUBSECRETARIA DE EDUCACIÓN BÁSICA DE LA SECRETARÍA DE EDUCACIÓN PÚBLICA",
+      "nombre": "CLAUDIA CURIEL DE ICAZA",
+      "cargo": "SECRETARIA DE CULTURA",
       "categoria": "secretarios",
       "intervenciones": 4
     },
     {
-      "nombre": "PEDRO ORTEGA FONSECA",
-      "cargo": "DIRECTOR GENERAL PARA EL BIENESTAR DE LAS PERSONAS CON DISCAPACIDAD",
+      "nombre": "OMAR VÁZQUEZ HERRERA",
+      "cargo": "DIRECTOR GENERAL DEL INSTITUTO NACIONAL DE ANTROPOLOGÍA E HISTORIA (INAH)",
       "categoria": "directores",
       "intervenciones": 4
-    },
-    {
-      "nombre": "ROMMEL PACHECO MARRUFO",
-      "cargo": "DIRECTOR GENERAL DE LA COMISIÓN NACIONAL DE CULTURA FÍSICA Y DEPORTE (CONADE)",
-      "categoria": "directores",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "ELVIRA MÉNDEZ BAUTISTA",
-      "cargo": "TITULAR DE CONSEJO NACIONAL PARA PREVENIR LA DISCRIMINACIÓN (CONAPRED)",
-      "categoria": "otros",
-      "intervenciones": 1
-    },
-    {
-      "nombre": "JAVIER LEÓN",
-      "cargo": "REPRESENTANTE DE NESTLÉ MÉXICO",
-      "categoria": "otros",
-      "intervenciones": 1
-    },
-    {
-      "nombre": "LETICIA RAMÍREZ AMAYA",
-      "cargo": "SECRETARIA DE BIENESTAR",
-      "categoria": "secretarios",
-      "intervenciones": 1
-    },
-    {
-      "nombre": "WILMAR ALONSO LÓPEZ GONZÁLEZ",
-      "cargo": "REPRESENTANTE DE PRODUCTORES DEL EJIDO CHICHARRAS",
-      "categoria": "otros",
-      "intervenciones": 1
     }
   ]
 }
