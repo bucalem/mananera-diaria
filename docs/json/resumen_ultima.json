@@ -1,34 +1,52 @@
 {
-  "fecha": "2026-12-07",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 07 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-07-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-08",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 08 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-08-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 25,
+  "n_preguntas": 63,
   "temas": [
-    "Salario mínimo",
-    "Productividad",
-    "Canastas básicas",
-    "Jornada laboral",
-    "Conasami",
-    "Poder adquisitivo"
+    "Acción número",
+    "Seguro popular",
+    "Zona número",
+    "Cuanto acción",
+    "Consultas especialidad",
+    "Auditoría superior"
   ],
   "participantes": [
     {
-      "nombre": "TERESO MEDINA RAMÍREZ",
-      "cargo": "SECRETARIO GENERAL DE LA CONFEDERACIÓN DE TRABAJADORES DE MÉXICO",
-      "categoria": "otros",
-      "intervenciones": 4
+      "nombre": "ZOÉ ROBLEDO ABURTO",
+      "cargo": "DIRECTOR GENERAL INSTITUTO MEXICANO DEL SEGURO SOCIAL (IMSS)",
+      "categoria": "directores",
+      "intervenciones": 68
     },
     {
-      "nombre": "JOSÉ MEDINA MORA",
-      "cargo": "PRESIDENTE DEL CONSEJO COORDINADOR EMPRESARIAL",
-      "categoria": "otros",
-      "intervenciones": 2
+      "nombre": "ALEJANDRO SVARCH PÉREZ",
+      "cargo": "DIRECTOR GENERAL DEL IMSS BIENESTAR",
+      "categoria": "directores",
+      "intervenciones": 49
     },
     {
-      "nombre": "MARATH BARUCH BOLAÑOS LÓPEZ",
-      "cargo": "SECRETARIO DEL TRABAJO Y PREVISIÓN SOCIAL",
+      "nombre": "MARTÍ BATRES GUADARRAMA",
+      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO (ISSSTE)",
+      "categoria": "directores",
+      "intervenciones": 16
+    },
+    {
+      "nombre": "DAVID KERSHENOBICH STALNIKOWITZ",
+      "cargo": "SECRETARIO DE SALUD",
       "categoria": "secretarios",
+      "intervenciones": 1
+    },
+    {
+      "nombre": "INDIRA VIZCAÍNO SILVA",
+      "cargo": "GOBERNADORA DE COLIMA",
+      "categoria": "gobernadores",
+      "intervenciones": 1
+    },
+    {
+      "nombre": "VÍCTOR HUGO BAUTISTA HERNÁNDEZ",
+      "cargo": "DIRECTOR MÉDICO DEL ISSSTE",
+      "categoria": "directores",
       "intervenciones": 1
     }
   ]
