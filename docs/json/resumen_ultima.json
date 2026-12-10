@@ -1,52 +1,46 @@
 {
-  "fecha": "2026-12-08",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 08 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-08-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-09",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 09 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 63,
+  "n_preguntas": 68,
   "temas": [
-    "Acción número",
-    "Seguro popular",
-    "Zona número",
-    "Cuanto acción",
-    "Consultas especialidad",
-    "Auditoría superior"
+    "Centros comando",
+    "Centro comando",
+    "Seguridad protección",
+    "Protección ciudadana",
+    "Infraestructura informática",
+    "Informática vinculación"
   ],
   "participantes": [
     {
-      "nombre": "ZOÉ ROBLEDO ABURTO",
-      "cargo": "DIRECTOR GENERAL INSTITUTO MEXICANO DEL SEGURO SOCIAL (IMSS)",
-      "categoria": "directores",
-      "intervenciones": 68
-    },
-    {
-      "nombre": "ALEJANDRO SVARCH PÉREZ",
-      "cargo": "DIRECTOR GENERAL DEL IMSS BIENESTAR",
-      "categoria": "directores",
-      "intervenciones": 49
-    },
-    {
-      "nombre": "MARTÍ BATRES GUADARRAMA",
-      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO (ISSSTE)",
-      "categoria": "directores",
-      "intervenciones": 16
-    },
-    {
-      "nombre": "DAVID KERSHENOBICH STALNIKOWITZ",
-      "cargo": "SECRETARIO DE SALUD",
+      "nombre": "OMAR GARCÍA HARFUCH",
+      "cargo": "SECRETARIO DE SEGURIDAD Y PROTECCIÓN CIUDADANA",
       "categoria": "secretarios",
-      "intervenciones": 1
+      "intervenciones": 256
     },
     {
-      "nombre": "INDIRA VIZCAÍNO SILVA",
-      "cargo": "GOBERNADORA DE COLIMA",
-      "categoria": "gobernadores",
-      "intervenciones": 1
+      "nombre": "JUAN MANUEL GARCÍA ORTEGÓN",
+      "cargo": "TITULAR DE LA UNIDAD DE INFRAESTRUCTURA INFORMÁTICA Y VINCULACIÓN TECNOLÓGICA",
+      "categoria": "otros",
+      "intervenciones": 17
     },
     {
-      "nombre": "VÍCTOR HUGO BAUTISTA HERNÁNDEZ",
-      "cargo": "DIRECTOR MÉDICO DEL ISSSTE",
-      "categoria": "directores",
+      "nombre": "RAYMUNDO PEDRO MORALES ÁNGELES",
+      "cargo": "SECRETARIO DE MARINA",
+      "categoria": "secretarios",
+      "intervenciones": 9
+    },
+    {
+      "nombre": "ROSA ICELA RODRÍGUEZ VELÁZQUEZ",
+      "cargo": "SECRETARIA DE GOBERNACIÓN",
+      "categoria": "secretarios",
+      "intervenciones": 9
+    },
+    {
+      "nombre": "MARCELA FIGUEROA FRANCO",
+      "cargo": "TITULAR DEL SECRETARIADO EJECUTIVO DEL SISTEMA NACIONAL DE SEGURIDAD PÚBLICA",
+      "categoria": "secretarios",
       "intervenciones": 1
     }
   ]
