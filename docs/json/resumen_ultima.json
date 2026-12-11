@@ -1,45 +1,39 @@
 {
-  "fecha": "2026-12-09",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 09 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-10",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 10 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-10-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 68,
+  "n_preguntas": 42,
   "temas": [
-    "Centros comando",
-    "Centro comando",
-    "Seguridad protección",
-    "Protección ciudadana",
-    "Infraestructura informática",
-    "Informática vinculación"
+    "Establecimiento",
+    "Línea mujeres",
+    "Semana enero",
+    "Seguridad interior",
+    "Protocolo",
+    "Sobrerrepresentación"
   ],
   "participantes": [
     {
-      "nombre": "OMAR GARCÍA HARFUCH",
-      "cargo": "SECRETARIO DE SEGURIDAD Y PROTECCIÓN CIUDADANA",
-      "categoria": "secretarios",
-      "intervenciones": 256
-    },
-    {
-      "nombre": "JUAN MANUEL GARCÍA ORTEGÓN",
-      "cargo": "TITULAR DE LA UNIDAD DE INFRAESTRUCTURA INFORMÁTICA Y VINCULACIÓN TECNOLÓGICA",
+      "nombre": "MIGUEL ÁNGEL ELORZA VÁSQUEZ",
+      "cargo": "COORDINADOR DE INFODEMIA",
       "categoria": "otros",
-      "intervenciones": 17
+      "intervenciones": 4
     },
     {
-      "nombre": "RAYMUNDO PEDRO MORALES ÁNGELES",
-      "cargo": "SECRETARIO DE MARINA",
+      "nombre": "NOEMÍ JUÁREZ PÉREZ",
+      "cargo": "SUBSECRETARIA DE EDUCACIÓN BÁSICA DE LA SECRETARÍA DE EDUCACIÓN PÚBLICA",
       "categoria": "secretarios",
-      "intervenciones": 9
+      "intervenciones": 4
     },
     {
-      "nombre": "ROSA ICELA RODRÍGUEZ VELÁZQUEZ",
-      "cargo": "SECRETARIA DE GOBERNACIÓN",
-      "categoria": "secretarios",
-      "intervenciones": 9
+      "nombre": "CRYSTEL GUADALUPE ARELLANO MORENO",
+      "cargo": "COORDINADORA NACIONAL DE TRANSFORMACIÓN DIGITAL",
+      "categoria": "otros",
+      "intervenciones": 1
     },
     {
-      "nombre": "MARCELA FIGUEROA FRANCO",
-      "cargo": "TITULAR DEL SECRETARIADO EJECUTIVO DEL SISTEMA NACIONAL DE SEGURIDAD PÚBLICA",
+      "nombre": "LAURA ITZEL CASTILLO",
+      "cargo": "SECRETARIA DE LAS MUJERES",
       "categoria": "secretarios",
       "intervenciones": 1
     }
