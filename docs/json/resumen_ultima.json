@@ -1,41 +1,47 @@
 {
-  "fecha": "2026-12-10",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 10 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-10-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-11",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 11 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-11-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 42,
+  "n_preguntas": 74,
   "temas": [
-    "Establecimiento",
-    "Línea mujeres",
-    "Semana enero",
-    "Seguridad interior",
-    "Protocolo",
-    "Sobrerrepresentación"
+    "Turismo comunitario",
+    "Experiencias",
+    "Turismo fonatur",
+    "Turísticas comunitarias",
+    "Fomento turismo",
+    "Unesco"
   ],
   "participantes": [
     {
-      "nombre": "MIGUEL ÁNGEL ELORZA VÁSQUEZ",
-      "cargo": "COORDINADOR DE INFODEMIA",
+      "nombre": "ZOÉ ROBLEDO ABURTO",
+      "cargo": "DIRECTOR GENERAL INSTITUTO MEXICANO DEL SEGURO SOCIAL (IMSS)",
+      "categoria": "directores",
+      "intervenciones": 17
+    },
+    {
+      "nombre": "JOSEFINA RODRÍGUEZ ZAMORA",
+      "cargo": "SECRETARIA DE TURISMO",
+      "categoria": "secretarios",
+      "intervenciones": 16
+    },
+    {
+      "nombre": "ANDRÉS MORALES ARCINIEGAS",
+      "cargo": "REPRESENTANTE DE LA ORGANIZACIÓN DE LAS NACIONES UNIDAS PARA LA EDUCACIÓN, LA CIENCIA Y LA CULTURA EN MÉXICO",
       "categoria": "otros",
       "intervenciones": 4
     },
     {
-      "nombre": "NOEMÍ JUÁREZ PÉREZ",
-      "cargo": "SUBSECRETARIA DE EDUCACIÓN BÁSICA DE LA SECRETARÍA DE EDUCACIÓN PÚBLICA",
-      "categoria": "secretarios",
-      "intervenciones": 4
+      "nombre": "MARÍA ELENA LEZAMA ESPINOSA",
+      "cargo": "GOBERNADORA DE QUINTANA ROO",
+      "categoria": "gobernadores",
+      "intervenciones": 2
     },
     {
-      "nombre": "CRYSTEL GUADALUPE ARELLANO MORENO",
-      "cargo": "COORDINADORA NACIONAL DE TRANSFORMACIÓN DIGITAL",
+      "nombre": "SEBASTIÁN RAMÍREZ MENDOZA",
+      "cargo": "TITULAR DEL FONDO NACIONAL DEL FOMENTO AL TURISMO (FONATUR)",
       "categoria": "otros",
-      "intervenciones": 1
-    },
-    {
-      "nombre": "LAURA ITZEL CASTILLO",
-      "cargo": "SECRETARIA DE LAS MUJERES",
-      "categoria": "secretarios",
-      "intervenciones": 1
+      "intervenciones": 2
     }
   ]
 }
