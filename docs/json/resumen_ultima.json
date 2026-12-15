@@ -1,47 +1,29 @@
 {
-  "fecha": "2026-12-11",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 11 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-11-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-14",
+  "titulo": "Versión estenográfica. Conferencia de prensa del 14 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-del-14-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 74,
+  "n_preguntas": 21,
   "temas": [
-    "Turismo comunitario",
-    "Experiencias",
-    "Turismo fonatur",
-    "Turísticas comunitarias",
-    "Fomento turismo",
-    "Unesco"
+    "Aseguradoras",
+    "Condusef",
+    "Seguros fianzas",
+    "Gastos médicos",
+    "Periodos espera",
+    "Hospitales privados"
   ],
   "participantes": [
     {
-      "nombre": "ZOÉ ROBLEDO ABURTO",
-      "cargo": "DIRECTOR GENERAL INSTITUTO MEXICANO DEL SEGURO SOCIAL (IMSS)",
-      "categoria": "directores",
-      "intervenciones": 17
-    },
-    {
-      "nombre": "JOSEFINA RODRÍGUEZ ZAMORA",
-      "cargo": "SECRETARIA DE TURISMO",
+      "nombre": "ROSA ICELA RODRÍGUEZ VELÁZQUEZ",
+      "cargo": "SECRETARIA DE GOBERNACIÓN",
       "categoria": "secretarios",
-      "intervenciones": 16
+      "intervenciones": 529
     },
     {
-      "nombre": "ANDRÉS MORALES ARCINIEGAS",
-      "cargo": "REPRESENTANTE DE LA ORGANIZACIÓN DE LAS NACIONES UNIDAS PARA LA EDUCACIÓN, LA CIENCIA Y LA CULTURA EN MÉXICO",
+      "nombre": "CÉSAR IVÁN ESCALANTE RUIZ",
+      "cargo": "PROCURADOR FEDERAL DEL CONSUMIDOR",
       "categoria": "otros",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "MARÍA ELENA LEZAMA ESPINOSA",
-      "cargo": "GOBERNADORA DE QUINTANA ROO",
-      "categoria": "gobernadores",
-      "intervenciones": 2
-    },
-    {
-      "nombre": "SEBASTIÁN RAMÍREZ MENDOZA",
-      "cargo": "TITULAR DEL FONDO NACIONAL DEL FOMENTO AL TURISMO (FONATUR)",
-      "categoria": "otros",
-      "intervenciones": 2
+      "intervenciones": 9
     }
   ]
 }
