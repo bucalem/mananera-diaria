@@ -1,29 +1,53 @@
 {
-  "fecha": "2026-12-14",
-  "titulo": "Versión estenográfica. Conferencia de prensa del 14 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-del-14-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-15",
+  "titulo": "Versión estenográfica. Conferencia de prensa del 15 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-del-15-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 21,
+  "n_preguntas": 20,
   "temas": [
-    "Aseguradoras",
-    "Condusef",
-    "Seguros fianzas",
-    "Gastos médicos",
-    "Periodos espera",
-    "Hospitales privados"
+    "Ciento avance",
+    "Vacuna",
+    "Trato digno",
+    "Díaz espinosa",
+    "Lourdes díaz",
+    "Camas"
   ],
   "participantes": [
     {
       "nombre": "ROSA ICELA RODRÍGUEZ VELÁZQUEZ",
       "cargo": "SECRETARIA DE GOBERNACIÓN",
       "categoria": "secretarios",
-      "intervenciones": 529
+      "intervenciones": 400
     },
     {
-      "nombre": "CÉSAR IVÁN ESCALANTE RUIZ",
-      "cargo": "PROCURADOR FEDERAL DEL CONSUMIDOR",
+      "nombre": "ZOÉ ROBLEDO ABURTO",
+      "cargo": "DIRECTOR GENERAL INSTITUTO MEXICANO DEL SEGURO SOCIAL (IMSS)",
+      "categoria": "directores",
+      "intervenciones": 52
+    },
+    {
+      "nombre": "MARTÍ BATRES GUADARRAMA",
+      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO (ISSSTE)",
+      "categoria": "directores",
+      "intervenciones": 49
+    },
+    {
+      "nombre": "DAVID KERSHENOBICH STALNIKOWITZ",
+      "cargo": "SECRETARIO DE SALUD",
+      "categoria": "secretarios",
+      "intervenciones": 25
+    },
+    {
+      "nombre": "ALONDRA GARCÍA CARBAJAL",
+      "cargo": "SECRETARIA DE SALUD DEL ESTADO DE GUERRERO",
       "categoria": "otros",
-      "intervenciones": 9
+      "intervenciones": 1
+    },
+    {
+      "nombre": "RICARDO GERARDO GUERRERO MORALES",
+      "cargo": "SECRETARIO DE SALUD DE TAMAULIPAS",
+      "categoria": "otros",
+      "intervenciones": 1
     }
   ]
 }
