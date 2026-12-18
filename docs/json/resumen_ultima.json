@@ -1,77 +1,35 @@
 {
-  "fecha": "2026-12-16",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 16 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-16-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-17",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 17 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-17-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 37,
+  "n_preguntas": 51,
   "temas": [
-    "Atasta",
-    "Nuevas subestaciones",
-    "Auditoría",
-    "Internacional comercio",
-    "Energía eléctrica",
-    "Acuerdo libre"
+    "Agencia trenes",
+    "Trenes transporte",
+    "Público integrado",
+    "Agrupamiento",
+    "Complejo carga",
+    "Corredor ferroviario"
   ],
   "participantes": [
     {
-      "nombre": "EMILIA ESTHER CALLEJA ALOR",
-      "cargo": "DIRECTORA GENERAL DE LA COMISIÓN FEDERAL DE ELECTRICIDAD (CFE)",
-      "categoria": "directores",
-      "intervenciones": 17
-    },
-    {
-      "nombre": "LAURA DEL CARMEN HERNÁNDEZ ZAPATA",
-      "cargo": "BENEFICIARIA INFONAVIT DEL PROGRAMA VIVIENDA PARA EL BIENESTAR",
+      "nombre": "ANDRÉS LAJOUS LOAEZA",
+      "cargo": "TITULAR DE LA AGENCIA DE TRENES Y TRANSPORTE PÚBLICO INTEGRADO",
       "categoria": "otros",
-      "intervenciones": 9
+      "intervenciones": 109
     },
     {
-      "nombre": "LUZ ELENA GONZÁLEZ ESCOBAR",
-      "cargo": "SECRETARIA DE ENERGÍA",
+      "nombre": "NOEMÍ JUÁREZ PÉREZ",
+      "cargo": "SUBSECRETARIA DE EDUCACIÓN BÁSICA DE LA SECRETARÍA DE EDUCACIÓN PÚBLICA",
       "categoria": "secretarios",
-      "intervenciones": 9
+      "intervenciones": 81
     },
     {
-      "nombre": "EDNA ELENA VEGA RANGEL",
-      "cargo": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "categoria": "secretarios",
-      "intervenciones": 8
-    },
-    {
-      "nombre": "JAVIER MAY RODRÍGUEZ",
-      "cargo": "GOBERNADOR DE TABASCO",
-      "categoria": "gobernadores",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "MIGUEL ÁNGEL ELORZA VÁSQUEZ",
-      "cargo": "COORDINADOR DE INFODEMIA",
+      "nombre": "NÉSTOR NÚÑEZ LÓPEZ",
+      "cargo": "TITULAR DE LA UNIDAD DE VINCULACIÓN INSTITUCIONAL Y PATRIMONIO DE LA SICT",
       "categoria": "otros",
       "intervenciones": 4
-    },
-    {
-      "nombre": "ÁNGEL DANIEL",
-      "cargo": "HIJO DE BENEFICIARIA INFONAVIT DEL PROGRAMA DE VIVIENDA PARA EL BIENESTAR",
-      "categoria": "otros",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "LAURA DEL CARMEN ZAPATA LÓPEZ",
-      "cargo": "BENEFICIARIA INFONAVIT DEL PROGRAMA DE VIVIENDA PARA EL BIENESTAR",
-      "categoria": "otros",
-      "intervenciones": 1
-    },
-    {
-      "nombre": "OCTAVIO ROMERO OROPEZA",
-      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES (INFONAVIT)",
-      "categoria": "directores",
-      "intervenciones": 1
-    },
-    {
-      "nombre": "YOCELYN",
-      "cargo": "HIJA DE BENEFICIARIA INFONAVIT DEL PROGRAMA DE VIVIENDA PARA EL BIENESTAR",
-      "categoria": "otros",
-      "intervenciones": 1
     }
   ]
 }
