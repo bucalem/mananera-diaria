@@ -1,16 +1,59 @@
 {
-  "fecha": "2026-12-18",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 18 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-18-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-21",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 21 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-21-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 5,
+  "n_preguntas": 36,
   "temas": [
-    "Jorge hernández",
-    "Hernán hernández",
-    "Eduardo hernández",
-    "Sigue sigue",
-    "Rosa morada",
-    "Música"
+    "Nayarit",
+    "Regional docente",
+    "Compostela",
+    "Varas",
+    "Plan maestro",
+    "Tepic"
   ],
-  "participantes": []
+  "participantes": [
+    {
+      "nombre": "ALEJANDRO SVARCH PÉREZ",
+      "cargo": "DIRECTOR GENERAL DEL IMSS BIENESTAR",
+      "categoria": "directores",
+      "intervenciones": 36
+    },
+    {
+      "nombre": "MIGUEL ÁNGEL NAVARRO",
+      "cargo": "GOBERNADOR DE NAYARIT",
+      "categoria": "gobernadores",
+      "intervenciones": 17
+    },
+    {
+      "nombre": "DR. NATZUL AGUIRRE",
+      "cargo": "DIRECTOR DEL HOSPITAL REGIONAL DOCENTE DE ALTA ESPECIALIDAD",
+      "categoria": "directores",
+      "intervenciones": 9
+    },
+    {
+      "nombre": "CÉSAR IVÁN ESCALANTE RUIZ",
+      "cargo": "PROCURADOR FEDERAL DEL CONSUMIDOR",
+      "categoria": "otros",
+      "intervenciones": 1
+    },
+    {
+      "nombre": "JORGE MENDOZA SÁNCHEZ",
+      "cargo": "DIRECTOR GENERAL DEL BANCO NACIONAL DE OBRAS Y SERVICIOS PÚBLICOS (BANOBRAS)",
+      "categoria": "directores",
+      "intervenciones": 1
+    },
+    {
+      "nombre": "MARCELA FIGUEROA FRANCO",
+      "cargo": "TITULAR DEL SECRETARIADO EJECUTIVO DEL SISTEMA NACIONAL DE SEGURIDAD PÚBLICA",
+      "categoria": "secretarios",
+      "intervenciones": 1
+    },
+    {
+      "nombre": "SEBASTIÁN RAMÍREZ MENDOZA",
+      "cargo": "DIRECTOR GENERAL DEL FONDO NACIONAL DE FOMENTO AL TURISMO (FONATUR)",
+      "categoria": "directores",
+      "intervenciones": 1
+    }
+  ]
 }
