@@ -1,29 +1,65 @@
 {
-  "fecha": "2026-12-22",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 22 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-22-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-23",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 23 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-23-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 59,
+  "n_preguntas": 67,
   "temas": [
-    "Migración inm",
-    "Gastronomía mexicana",
-    "Cocineras cocineros",
-    "Ballet",
-    "Duda alguna",
-    "Enero octubre"
+    "Infonavit programa",
+    "Atlas",
+    "Cultural secretaría",
+    "Desarrollo cultural",
+    "Feliz navidad",
+    "Programa vivienda"
   ],
   "participantes": [
     {
-      "nombre": "JOSEFINA RODRÍGUEZ ZAMORA",
-      "cargo": "SECRETARIA DE TURISMO",
-      "categoria": "secretarios",
-      "intervenciones": 100
+      "nombre": "ADÁN LÓPEZ",
+      "cargo": "BENEFICIARIO INFONAVIT PROGRAMA VIVIENDA PARA EL BIENESTAR",
+      "categoria": "otros",
+      "intervenciones": 64
     },
     {
-      "nombre": "SERGIO SALOMÓN CÉSPEDES PEREGRINA",
-      "cargo": "COMISIONADO DEL INSTITUTO NACIONAL DE MIGRACIÓN (INM)",
+      "nombre": "MARINA NÚÑEZ BESPALOVA",
+      "cargo": "SUBSECRETARIA DE DESARROLLO CULTURAL DE LA SECRETARÍA DE CULTURA",
+      "categoria": "secretarios",
+      "intervenciones": 50
+    },
+    {
+      "nombre": "EDUARDO RAMÍREZ AGUILAR",
+      "cargo": "GOBERNADOR DE CHIAPAS",
+      "categoria": "gobernadores",
+      "intervenciones": 9
+    },
+    {
+      "nombre": "SARAÍ",
+      "cargo": "ESPOSA DEL BENEFICIARIO INFONAVIT PROGRAMA VIVIENDA PARA EL BIENESTAR",
       "categoria": "otros",
-      "intervenciones": 81
+      "intervenciones": 9
+    },
+    {
+      "nombre": "MIGUEL ÁNGEL ELORZA VÁSQUEZ",
+      "cargo": "COORDINADOR DE INFODEMIA",
+      "categoria": "otros",
+      "intervenciones": 4
+    },
+    {
+      "nombre": "OCTAVIO ROMERO",
+      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES (INFONAVIT)",
+      "categoria": "directores",
+      "intervenciones": 4
+    },
+    {
+      "nombre": "OCTAVIO ROMERO OROPEZA",
+      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES (INFONAVIT)",
+      "categoria": "directores",
+      "intervenciones": 4
+    },
+    {
+      "nombre": "JOSÉ ALFONSO IRACHETA CARROLL",
+      "cargo": "DIRECTOR GENERAL DEL INSTITUTO NACIONAL DE SUELO SUSTENTABLE (INSUS)",
+      "categoria": "directores",
+      "intervenciones": 1
     }
   ]
 }
