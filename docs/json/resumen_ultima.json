@@ -1,65 +1,29 @@
 {
-  "fecha": "2026-12-23",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 23 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-23-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-28",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 28 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-28-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 67,
+  "n_preguntas": 53,
   "temas": [
-    "Infonavit programa",
-    "Atlas",
-    "Cultural secretaría",
-    "Desarrollo cultural",
-    "Feliz navidad",
-    "Programa vivienda"
+    "Cuba",
+    "Jitomate",
+    "Turismo comunitario",
+    "Millones becarios",
+    "Derecho internacional",
+    "Naciones unidas"
   ],
   "participantes": [
     {
-      "nombre": "ADÁN LÓPEZ",
-      "cargo": "BENEFICIARIO INFONAVIT PROGRAMA VIVIENDA PARA EL BIENESTAR",
-      "categoria": "otros",
-      "intervenciones": 64
-    },
-    {
-      "nombre": "MARINA NÚÑEZ BESPALOVA",
-      "cargo": "SUBSECRETARIA DE DESARROLLO CULTURAL DE LA SECRETARÍA DE CULTURA",
+      "nombre": "MARIO DELGADO CARRILLO",
+      "cargo": "SECRETARIO DE EDUCACIÓN PÚBLICA",
       "categoria": "secretarios",
-      "intervenciones": 50
+      "intervenciones": 25
     },
     {
-      "nombre": "EDUARDO RAMÍREZ AGUILAR",
-      "cargo": "GOBERNADOR DE CHIAPAS",
-      "categoria": "gobernadores",
-      "intervenciones": 9
-    },
-    {
-      "nombre": "SARAÍ",
-      "cargo": "ESPOSA DEL BENEFICIARIO INFONAVIT PROGRAMA VIVIENDA PARA EL BIENESTAR",
+      "nombre": "CÉSAR IVÁN ESCALANTE RUIZ",
+      "cargo": "PROCURADOR FEDERAL DEL CONSUMIDOR",
       "categoria": "otros",
-      "intervenciones": 9
-    },
-    {
-      "nombre": "MIGUEL ÁNGEL ELORZA VÁSQUEZ",
-      "cargo": "COORDINADOR DE INFODEMIA",
-      "categoria": "otros",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "OCTAVIO ROMERO",
-      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES (INFONAVIT)",
-      "categoria": "directores",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "OCTAVIO ROMERO OROPEZA",
-      "cargo": "DIRECTOR GENERAL DEL INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES (INFONAVIT)",
-      "categoria": "directores",
-      "intervenciones": 4
-    },
-    {
-      "nombre": "JOSÉ ALFONSO IRACHETA CARROLL",
-      "cargo": "DIRECTOR GENERAL DEL INSTITUTO NACIONAL DE SUELO SUSTENTABLE (INSUS)",
-      "categoria": "directores",
-      "intervenciones": 1
+      "intervenciones": 16
     }
   ]
 }
