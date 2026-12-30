@@ -1,29 +1,23 @@
 {
-  "fecha": "2026-12-28",
-  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 28 de diciembre de 2026",
-  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-28-de-diciembre-de-2026?idiom=es",
+  "fecha": "2026-12-29",
+  "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 29 de diciembre de 2026",
+  "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-29-de-diciembre-de-2026?idiom=es",
   "incompleto": false,
-  "n_preguntas": 53,
+  "n_preguntas": 59,
   "temas": [
+    "López mateos",
+    "Acción número",
     "Cuba",
-    "Jitomate",
-    "Turismo comunitario",
-    "Millones becarios",
-    "Derecho internacional",
-    "Naciones unidas"
+    "Bahía cochinos",
+    "Realmente usted",
+    "Levante bloqueo"
   ],
   "participantes": [
     {
-      "nombre": "MARIO DELGADO CARRILLO",
-      "cargo": "SECRETARIO DE EDUCACIÓN PÚBLICA",
-      "categoria": "secretarios",
-      "intervenciones": 25
-    },
-    {
-      "nombre": "CÉSAR IVÁN ESCALANTE RUIZ",
-      "cargo": "PROCURADOR FEDERAL DEL CONSUMIDOR",
-      "categoria": "otros",
-      "intervenciones": 16
+      "nombre": "ZOÉ ROBLEDO ABURTO",
+      "cargo": "DIRECTOR GENERAL INSTITUTO MEXICANO DEL SEGURO SOCIAL (IMSS)",
+      "categoria": "directores",
+      "intervenciones": 70
     }
   ]
 }
